@@ -1,0 +1,6 @@
+{
+  "name": "TypeMotion",
+  "description": "Kinetic text and paragraph animation studio for video editing with timed appear and disappear effects and direct MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
